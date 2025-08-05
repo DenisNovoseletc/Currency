@@ -1,0 +1,5 @@
+<?php
+$MESS['CUSTOM_CURRENCY_LIST_CODE'] = 'Код валюты';
+$MESS['CUSTOM_CURRENCY_LIST_DATE'] = 'Дата';
+$MESS['CUSTOM_CURRENCY_LIST_COURSE'] = 'Курс';
+$MESS['CUSTOM_CURRENCY_LIST_NO_DATA'] = 'Данные не найдены'; 
